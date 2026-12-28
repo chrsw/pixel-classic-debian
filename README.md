@@ -79,6 +79,33 @@ To customise, copy a file from `/etc/xdg/pixel-classic/` to the same place
 under `~/.config/`. LXTerminal and the desktop settings are copied there at
 first login.
 
+## Optional: larger window buttons
+
+The minimise, maximise and close buttons are 8 pixels wide, as in 2016.
+Raspberry Pi's later theme includes a 14 pixel set that fits the same title
+bar. To use it for your account only, run this without `sudo`:
+
+```sh
+mkdir -p ~/.themes/PiX-Classic-Large ~/.config/openbox
+cp -r /usr/share/themes/PiX-Classic/openbox-3 ~/.themes/PiX-Classic-Large/
+for f in /usr/share/themes/PiX/openbox-3/*_l.xbm; do
+  cp "$f" ~/.themes/PiX-Classic-Large/openbox-3/"$(basename "$f" _l.xbm)".xbm
+done
+cp -n /etc/xdg/pixel-classic/openbox/lxde-pi-rc.xml ~/.config/openbox/
+sed -i 's|<name>PiX-Classic</name>|<name>PiX-Classic-Large</name>|' ~/.config/openbox/lxde-pi-rc.xml
+```
+
+Then log out and back in. You now have your own copy of the window settings and
+keyboard shortcuts, so later changes to those in this repository will not reach
+your account.
+
+To go back, run this and log in again. It also discards any other changes you
+made to that settings file:
+
+```sh
+rm -r ~/.themes/PiX-Classic-Large ~/.config/openbox/lxde-pi-rc.xml
+```
+
 ## Differences from 2016
 
 - The volume control also shows a microphone button when there is a microphone.
