@@ -5,13 +5,27 @@ The 2016 Raspberry Pi **PIXEL** desktop on a modern Debian 13 (trixie) PC.
 It installs as a separate login session called **PIXEL Classic**. If you
 already have GNOME or another desktop, it stays installed and unchanged.
 
+## Installing Debian first
+
+Starting from an empty machine? Use the Debian 13 **netinst** image from
+[debian.org](https://www.debian.org/distrib/netinst), with a network cable
+plugged in if you can. Most of the installer's defaults are fine, except:
+
+- **Domain name:** leave it blank on a home network.
+- **Root password:** leave it blank, so your user gets `sudo`.
+- **Partitioning:** "Guided - use entire disk" erases everything on that disk.
+- **Software selection:** untick "Debian desktop environment" and every
+  desktop. Keep "standard system utilities". "SSH server" is optional.
+
+Debian then starts to a text login. Log in there and carry on below.
+
 ## Install
 
 On a Debian 13 system:
 
 ```sh
-su -c "apt install git curl"      # or: sudo apt install git curl
-git clone <this repository's URL>
+sudo apt install git curl      # with a root password: su -c "apt install git curl"
+git clone https://github.com/chrsw/pixel-classic-debian.git
 cd pixel-classic-debian
 ./install.sh
 ```
@@ -77,7 +91,8 @@ first login.
 - Apps use GTK 3 now, so some spacing differs by a pixel or two.
 - GTK 4 / libadwaita apps ignore themes and look like they do in GNOME.
 
-amd64 is tested. arm64 packages are listed but have not been tested.
+amd64 is tested, including on a ThinkPad T480s. arm64 packages are listed but
+have not been tested.
 
 - Chromium draws its own title bar. For the blue PIXEL one, right-click the tab
   strip and choose "Use system title bar and borders".
