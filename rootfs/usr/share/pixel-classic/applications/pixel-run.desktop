@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Name=Run...
+Comment=Run a command
+Exec=lxpanelctl-pi run
+Icon=system-run
+Categories=X-PixelMenu;Core;

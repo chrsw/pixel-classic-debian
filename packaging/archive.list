@@ -1,0 +1,46 @@
+# Files fetched from https://archive.raspberrypi.org/debian/ by install.sh.
+# Format: architecture  sha256  path     (architecture "any" = all machines)
+# A file whose checksum does not match is never installed.
+any fa2b0dc806dcf24fe676ec3840a89418bb52a794593b43fec0502788020f1e23 pool/ui/r/raspberrypi-ui-mods/raspberrypi-ui-mods_1.20161206.tar.xz
+any a1f518807e102cc3074ac1de0cd258b4f0e3d163e1cc2eaf86f74439615bac5a pool/main/r/rpd-icons/rpd-icons_0.18_all.deb
+any ae9418e029e654e2fbe9ce33768ea5985fa91441d1f8ac2cf7e015f0f2539fad pool/main/f/fonts-piboto/fonts-piboto_1.2_all.deb
+any 7bba423a21dedf13a601a95fdacb0e6b2c3aa2a67656e5c4917f4599828ef12b pool/main/r/rpd-wallpaper/rpd-wallpaper_0.6_all.deb
+amd64 91afcb2ddbb97275139e9a3223e977b6d77eefc8f0e625bb3db43aa0d37e217b pool/main/p/pix-theme/pix-theme_0.1_amd64.deb
+amd64 3f414c9ab1029809b77a02fb73abadbd60fc602c255f857aaa20471397f400d8 pool/main/g/gtk2-engines-clearlookspix/gtk2-engines-clearlookspix_2.20.8_amd64.deb
+amd64 23a01af037714dd0c395f5716a68e78e6274ee512491ab0866ca6857403fbd73 pool/main/o/openbox/openbox_3.6.1-12+rpt1_amd64.deb
+amd64 2926063d71b2566c75734b2395fddfdaab7e98164f2f576e5b81e67259213d6e pool/main/o/openbox/libobrender32v5_3.6.1-12+rpt1_amd64.deb
+amd64 9425282bcb0108e2edff85e77a04b4c6cee21958387ef5a140c3c80c6c891ab3 pool/main/o/openbox/libobt2v5_3.6.1-12+rpt1_amd64.deb
+amd64 fadba56b11f65d39a8c5acad228b6187d42a5edca8e85d02d4693233e1533614 pool/main/l/lxpanel-pi/lxpanel-pi_1.11_amd64.deb
+amd64 c9a1b461a7bbf73bf968fd0dd027707162cc09f94ed05c15f8c9217ec4bc6a78 pool/main/p/pplug-menu/lpplug-menu_1.28_amd64.deb
+amd64 14b2352c615a9487c84a3a6cfe4470ba580275df20062f4bb1c018ab971d7e38 pool/main/p/pplug-netman/lpplug-netman_1.21_amd64.deb
+amd64 d4d62ec1febe8518097adad8b998da0a32faf296f6f29547970ecc97fee81c21 pool/main/p/pplug-netman/pplug-netman-schema_1.21_amd64.deb
+amd64 18e0491cb911a4f7b8b8bfd9cc608cc571ea46bb2a167ad72ab3b02039c1501c pool/main/l/lp-connection-editor/lp-connection-editor_0.6_amd64.deb
+amd64 0df08133a0220d00dfc6e18ddf082d434e2f31e80fd0c63afcd1c521b8f08d94 pool/main/p/pplug-volumepulse/lpplug-volumepulse_1.20_amd64.deb
+amd64 e8121c066b2f8be702bcecc543472ef226033507407962f6eca35f4c2fc14fcc pool/main/p/pplug-bluetooth/lpplug-bluetooth_1.15_amd64.deb
+amd64 c20fa11db7b4776464ba84daa1095f537f1c8bbaca719f50cbc10b3d2be0d988 pool/main/p/pplug-ejecter/lpplug-ejecter_1.20_amd64.deb
+amd64 924308e1744b77873c9eb1f03fffcd479ee76b582cfdaf5946d435183eafea36 pool/main/p/pplug-ejecter/pplug-ejecter-data_1.20_amd64.deb
+amd64 58783e5cbf5d15baab949512d72c5882cd682ca833cba93a323dd4ce77f0901d pool/main/p/pplug-cpu/lpplug-cpu_1.11_amd64.deb
+amd64 eaa5324c4439b922fa7c2ef9e7e26e4e0c07b82138bbdfa8c0bff6454e393c90 pool/main/p/pplug-clock/lpplug-clock_1.14_amd64.deb
+amd64 5abe92895ff1563816df3d757ea75b5a11b16b9d16bf27ecf5a1b8a9f9dff204 pool/main/p/pishutdown/pishutdown_0.44_amd64.deb
+amd64 371549130b339f921e42407f528d125c85e45713041d35a02f5874dcd6afd341 pool/main/p/pi-greeter/pi-greeter_1.3_amd64.deb
+amd64 7932a309c6b11726373861c2b95be3b61fb87eb1347a2c942ef1517d045d726a pool/main/libn/libnma/libnma0_1.10.6-5+rpt1_amd64.deb
+arm64 78a4a11df7f4cc18307adabd8b65e015d13842589eeb90c8360a49ab33fed1fb pool/main/p/pix-theme/pix-theme_0.1_arm64.deb
+arm64 fdd97c71d04481d4b65f2308523d39ddaefc4202850df0afa90888007acfe6f5 pool/main/g/gtk2-engines-clearlookspix/gtk2-engines-clearlookspix_2.20.8_arm64.deb
+arm64 6c6742e2ebb18f893884983472f091ddfab14596a1a6e883d4b8e1970931180c pool/main/o/openbox/openbox_3.6.1-12+rpt1_arm64.deb
+arm64 678d65a03503bb5de4b00c646ea7a6da9ec7576a313dbf96be02a7391ec7ae1e pool/main/o/openbox/libobrender32v5_3.6.1-12+rpt1_arm64.deb
+arm64 7b4469b9e386bfa5daa8c958ba3079711b37936a0fba8642d1ca0da1f76f406d pool/main/o/openbox/libobt2v5_3.6.1-12+rpt1_arm64.deb
+arm64 a22105796397ed9eaf3a2976968fac7b505ee6adf319dec44af14753b926d1ca pool/main/l/lxpanel-pi/lxpanel-pi_1.11_arm64.deb
+arm64 3d748fce73a1e626b4f32ae123cea14d24b8f3b31a1bef52e626e7685ff6f0f2 pool/main/p/pplug-menu/lpplug-menu_1.28_arm64.deb
+arm64 a59dc65f63ae675142b84b905a56e39ea4038572ea2b1ab09f471a0f5e68984d pool/main/p/pplug-netman/lpplug-netman_1.21_arm64.deb
+arm64 4d10e274e19aa8df11e7fcacdb5eb010a34ea5b4cbdd9d000ce01e83e0574299 pool/main/p/pplug-netman/pplug-netman-schema_1.21_arm64.deb
+arm64 deac5b80f32660b93f1399854a3bbdd59b5ecb688520dc6927cf4019922e99d8 pool/main/l/lp-connection-editor/lp-connection-editor_0.6_arm64.deb
+arm64 d6fe10ca640f342c482a31f76ba259da7d9d49c2fda037427a483f421056d861 pool/main/p/pplug-volumepulse/lpplug-volumepulse_1.20_arm64.deb
+arm64 25ace15108906a1d3a0a8fb633c08ef713fe482c38d505e736e47e63c8fbb15e pool/main/p/pplug-bluetooth/lpplug-bluetooth_1.15_arm64.deb
+arm64 ca5fbc487478f8340c8c6a6076a005e7785ee1ed709e9f0cafc12494551d342e pool/main/p/pplug-ejecter/lpplug-ejecter_1.20_arm64.deb
+arm64 b732015f19ff0b5660fbee58a16e0431f10c485b144d66e226061dba28c2b521 pool/main/p/pplug-ejecter/pplug-ejecter-data_1.20_arm64.deb
+arm64 325f27352402b5bcf5d43938b78f4f5b4be903cb422029e179e1e26d725b27e6 pool/main/p/pplug-cpu/lpplug-cpu_1.11_arm64.deb
+arm64 5dec4b3db0d7bf209db09466b34d1b0e24110bada847e8cc302e455a690d4288 pool/main/p/pplug-clock/lpplug-clock_1.14_arm64.deb
+arm64 27fd8132a1aed45738d247218a192ba8af126f0a698139c1b6f7cc06d5ebebdd pool/main/p/pishutdown/pishutdown_0.44_arm64.deb
+arm64 b6fd03bd7f380f0b9a8c56458857966e6483103106e9f6941f1153ae0cb7aa41 pool/main/p/pi-greeter/pi-greeter_1.3_arm64.deb
+arm64 14126a3161b5339185fd37b04f775919fb0d1f0ebc9548713bc01c29f5c9484e pool/main/libn/libnma/libnma0_1.10.6-5+rpt1_arm64.deb
+any 2f064471b66eec7a676922a3b9c8e7951a85d397f30568a443fb88cf3961fce4 pool/ui/p/pix-icons/pix-icons_0.4_all.deb

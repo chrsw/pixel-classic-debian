@@ -1,0 +1,12 @@
+# Applications installed from Debian alongside the desktop, chosen to match
+# the 2016 menu. Remove a line to skip one; none are required by the desktop.
+galculator
+geany
+gpicview
+evince
+lxtask
+lxrandr
+lxappearance
+mousepad
+scrot
+xarchiver

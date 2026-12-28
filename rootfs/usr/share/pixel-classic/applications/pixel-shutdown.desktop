@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Name=Shutdown...
+Comment=Shut down, reboot or log out
+Exec=pishutdown
+Icon=system-shutdown
+Categories=X-PixelMenu;Core;

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=PIXEL Classic
+Comment=The 2016 Raspberry Pi PIXEL desktop
+Exec=/usr/bin/startpixel
+TryExec=/usr/bin/startpixel
+Type=Application
+DesktopNames=LXDE

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Name=PDF Viewer
+Comment=View PDF documents
+TryExec=evince
+Exec=evince %U
+Icon=xpdf
+StartupNotify=true
+MimeType=application/pdf;application/postscript;
+Categories=GTK;Utility;Viewer;

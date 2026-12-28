@@ -1,0 +1,6 @@
+# name the panel asks for   2016 PiX icon (directory/name)
+nm-device-wired             status/network-transmit-receive
+nm-no-connection            status/network-offline
+plugin-eject                actions/media-eject
+bluetooth-active            status/preferences-system-bluetooth-active
+bluetooth-inactive          status/preferences-system-bluetooth-inactive

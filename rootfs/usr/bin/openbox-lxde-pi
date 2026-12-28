@@ -1,0 +1,5 @@
+#!/bin/sh
+# Window manager command used by the PIXEL Classic lxsession profile.
+rc="${XDG_CONFIG_HOME:-$HOME/.config}/openbox/lxde-pi-rc.xml"
+[ -f "$rc" ] || rc=/etc/xdg/pixel-classic/openbox/lxde-pi-rc.xml
+exec /usr/bin/openbox --config-file "$rc" "$@"

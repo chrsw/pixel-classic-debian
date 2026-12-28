@@ -1,0 +1,139 @@
+# PIXEL Classic panel: the December 2016 layout from raspberrypi-ui-mods,
+# with each 2016 plugin mapped to its maintained lpplug-* successor.
+
+Global {
+  edge=top
+  align=left
+  margin=0
+  widthtype=percent
+  width=100
+  height=36
+  autohide=0
+  heightwhenhidden=2
+  setdocktype=1
+  setpartialstrut=1
+  background=0
+  iconsize=36
+  monitor=0
+}
+Plugin {
+  type=smenu
+  Config {
+    padding=5
+    show_tooltips=1
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
+Plugin {
+  type=launchbar
+  Config {
+    Button {
+      id=lxde-x-www-browser.desktop
+    }
+    Button {
+      id=pcmanfm.desktop
+    }
+    Button {
+      id=lxterminal.desktop
+    }
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=8
+  }
+}
+Plugin {
+  type=taskbar
+  expand=1
+  Config {
+    tooltips=1
+    IconsOnly=0
+    ShowAllDesks=0
+    UseMouseWheel=1
+    UseUrgencyHint=1
+    FlatButton=0
+    MaxTaskWidth=200
+    spacing=1
+    GroupedTasks=0
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
+Plugin {
+  type=tray
+  Config {
+  }
+}
+Plugin {
+  type=bluetooth
+  Config {
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
+Plugin {
+  type=netman
+  Config {
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
+Plugin {
+  type=volumepulse
+  Config {
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
+Plugin {
+  type=cpu
+  Config {
+    show_percentage=1
+    foreground=#a9a9a9
+    background=#d3d3d3
+  }
+}
+Plugin {
+  type=clock
+  Config {
+    time_format=%R
+    date_format=%A %x
+    custom_font=0
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
+Plugin {
+  type=ejecter
+  Config {
+    autohide=0
+    automount=0
+  }
+}

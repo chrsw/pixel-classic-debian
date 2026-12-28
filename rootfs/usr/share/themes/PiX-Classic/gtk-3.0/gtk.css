@@ -1,0 +1,47 @@
+/* Raspberry Pi's own port of PiX to GTK 3.24, plus fixes toward 2016. */
+@import url("../../PiX/gtk-3.0/gtk.css");
+
+/* Panel: 32px icons in a 36px bar leave no room for normal button padding. */
+#smenu, #bluetooth, #netman, #volumepulse, #cpu, #clock, #ejecter,
+#launchbar button, #taskbar button {
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+}
+#launchbar button { padding: 0 2px; }
+#clock { padding: 0 3px; color: #000000; }
+
+/* The CPU meter was a plain graph in 2016, not a button. */
+#cpu, #cpu:hover, #cpu:active {
+  border: 1px solid #666666;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  margin: 1px 0;
+}
+
+/* Taskbar button text. */
+#taskbar button label { color: #000000; padding: 0 2px; }
+
+/* Panel notifications are drawn as tooltips; give them the 2016 tooltip look. */
+window.tooltip, window.tooltip.background { background-color: #a0a0a0; }
+window.tooltip label { color: #ffffff; padding: 8px; }
+
+/* Boxed plus/minus tree expanders, using the 2016 images. */
+treeview.view.expander, treeview.view.expander:dir(rtl) {
+  -gtk-icon-source: -gtk-icontheme("pix-expander-plus");
+}
+treeview.view.expander:checked {
+  -gtk-icon-source: -gtk-icontheme("pix-expander-minus");
+}
+
+/* No box around the free-space text in the file manager. */
+statusbar frame, statusbar frame > border { border: none; }
+
+/* Menus: 2016 row height, flush with the panel and screen edge. */
+menu, .menu, .context-menu { margin: 0; padding: 0; }
+menu menuitem, .menu menuitem, .context-menu menuitem { padding: 2px 6px 3px 6px; }
+menu separator, .menu separator { margin: 4px 0 5px 0; }
+#sysmenu, #pixel-run\.desktop, #pixel-shutdown\.desktop { padding-left: 5px; }
+#sysmenu { min-width: 202px; }
+#sysmenu arrow { margin-right: -4px; }

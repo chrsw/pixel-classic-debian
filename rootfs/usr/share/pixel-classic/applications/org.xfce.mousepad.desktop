@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Name=Text Editor
+Comment=Simple text editor
+TryExec=mousepad
+Exec=mousepad %U
+Icon=accessories-text-editor
+StartupNotify=true
+MimeType=text/plain;
+Categories=GTK;Utility;TextEditor;

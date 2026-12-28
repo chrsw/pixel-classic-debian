@@ -1,0 +1,17 @@
+These files are adapted from raspberrypi-ui-mods 1.20161206,
+Copyright 2015-2016 Simon Long <simon@raspberrypi.org>, and are licensed under
+the GNU General Public License, version 2 or (at your option) any later version
+(https://www.gnu.org/licenses/old-licenses/gpl-2.0.html):
+
+  rootfs/etc/xdg/pixel-classic/lxpanel-pi/
+  rootfs/etc/xdg/pixel-classic/lxsession/
+  rootfs/etc/xdg/pixel-classic/menus/
+  rootfs/etc/xdg/pixel-classic/openbox/
+  rootfs/etc/xdg/pixel-classic/pcmanfm/
+  rootfs/usr/bin/startpixel
+  rootfs/usr/bin/openbox-lxde-pi
+  rootfs/usr/share/pixel-classic/applications/
+  rootfs/usr/share/pixel-classic/desktop-directories/
+  rootfs/usr/share/pixel-classic/icons/
+
+Packages and artwork downloaded by install.sh carry their own licences.

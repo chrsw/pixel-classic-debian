@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=PiX-Classic
+Comment=The 2016 PIXEL look: original GTK2 and Openbox themes, plus GTK3 fixes
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=PiX-Classic
+IconTheme=PiX
+CursorTheme=PiX
