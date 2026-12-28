@@ -191,7 +191,7 @@ for name in "${names[@]}"; do
       # Needs one function that only Raspberry Pi's libnma has. Installing that
       # libnma would remove GNOME Settings, so give the plugin a private copy.
       repack "$file" 's/libnma0 \([^)]*\)/libnma0/' ;;
-    lpplug-cpu_*) repack "$file" '' ;;
+    lpplug-cpu_*|lpplug-batt_*) repack "$file" '' ;;
     *) cp "$file" "$OUT/" ;;
   esac
 done
@@ -203,12 +203,32 @@ patch_plugin() { # package plugin old new
   [ "${#3}" = "${#4}" ] || die "patch for $2 changes length"
   LC_ALL=C grep -qF -- "$3" "$lib" || die "could not patch the $2 plugin"
   OLD=$3 NEW=$4 perl -0777 -pi -e 's/\Q$ENV{OLD}\E/$ENV{NEW}/g' "$lib"
+  rebuild "$dir"
+}
+rebuild() { # unpacked package
+  local dir=$1
   (cd "$dir" && find . -type f ! -path './DEBIAN/*' -printf '%P\0' | xargs -0 md5sum > DEBIAN/md5sums)
   dpkg-deb --root-owner-group -b "$dir" "$OUT" >/dev/null
 }
 case $ARCH in amd64) libdir=usr/lib/x86_64-linux-gnu ;; arm64) libdir=usr/lib/aarch64-linux-gnu ;; esac
 patch_plugin lpplug-netman netman libnma.so.0 libnmp.so.0
 patch_plugin lpplug-cpu cpu 'C:%3.0f' '%3.0f%%'   # "C:  0" -> "  0%"
+
+# Show "Not charging" (plugged in, battery full) as charged, not discharging.
+# The code is compiled from packaging/battery-status.c.
+case $ARCH in
+  amd64) offset=14848 old=f30f1efa41545553488b6f404885ed74
+    new=f30f1efa488b574041b8010000004885d274358a023c4e750cc70246756c6cc6420400eb2383e8433c127711ba0900040041b801000000480fa3c2720b4531c0837f1800410f94c04489c0c3 ;;
+  arm64) offset=13248 old=3f2303d5fd7bbda9fd030091f35301a9
+    new=5f2403d5092040f9690200b42a014039e80300aa200080525f350171cc0000545f0d0171600000545f19017181010054c0035fd65f550171c0ffff545f390171e1000054c8a88e52888dad72280100b93f11003920008052c0035fd6081940b91f010071e0179f1ac0035fd6 ;;
+esac
+batt=$(echo "$work"/lpplug-batt_*)
+OFFSET=$offset OLD=$old NEW=$new perl -e '
+  open my $f, "+<:raw", $ARGV[0] or die; seek $f, $ENV{OFFSET}, 0;
+  read $f, my $was, 16; exit 1 if unpack("H*", $was) ne $ENV{OLD};
+  seek $f, $ENV{OFFSET}, 0; print $f pack("H*", $ENV{NEW}); close $f or die;
+' "$batt/$libdir/lxpanel-pi/batt.so" || die "could not patch the battery plugin"
+rebuild "$batt"
 
 root=$work/pixel-classic-desktop
 mkdir -p "$root"

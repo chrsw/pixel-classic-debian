@@ -52,12 +52,14 @@ apt. No package source is added, and apt is told to stop rather than remove
 anything. The Raspberry Pi packages therefore do not receive automatic updates;
 updating means changing `archive.list`.
 
-Three of the packages are adjusted on the way:
+Four of the packages are adjusted on the way:
 
 - `gtk2-engines-clearlookspix`: a dependency that Debian has since renamed.
 - `lpplug-netman`: uses a private copy of Raspberry Pi's `libnma`. Installing
   that library normally would force GNOME Settings to be removed.
 - `lpplug-cpu`: shows `0%` instead of `C: 0`.
+- `lpplug-batt`: shows a full battery on mains power as charged, not discharging
+  (see `packaging/battery-status.c`).
 
 To customise, copy a file from `/etc/xdg/pixel-classic/` to the same place
 under `~/.config/`. LXTerminal and the desktop settings are copied there at
