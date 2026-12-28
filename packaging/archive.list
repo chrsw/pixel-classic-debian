@@ -21,6 +21,7 @@ amd64 c20fa11db7b4776464ba84daa1095f537f1c8bbaca719f50cbc10b3d2be0d988 pool/main
 amd64 924308e1744b77873c9eb1f03fffcd479ee76b582cfdaf5946d435183eafea36 pool/main/p/pplug-ejecter/pplug-ejecter-data_1.20_amd64.deb
 amd64 58783e5cbf5d15baab949512d72c5882cd682ca833cba93a323dd4ce77f0901d pool/main/p/pplug-cpu/lpplug-cpu_1.11_amd64.deb
 amd64 eaa5324c4439b922fa7c2ef9e7e26e4e0c07b82138bbdfa8c0bff6454e393c90 pool/main/p/pplug-clock/lpplug-clock_1.14_amd64.deb
+amd64 e39c84eafb8d657efc9710ca3d5eb2bbff64179d6f13a8d5b625c90087216a13 pool/main/p/pplug-batt/lpplug-batt_1.13_amd64.deb
 amd64 5abe92895ff1563816df3d757ea75b5a11b16b9d16bf27ecf5a1b8a9f9dff204 pool/main/p/pishutdown/pishutdown_0.44_amd64.deb
 amd64 371549130b339f921e42407f528d125c85e45713041d35a02f5874dcd6afd341 pool/main/p/pi-greeter/pi-greeter_1.3_amd64.deb
 amd64 7932a309c6b11726373861c2b95be3b61fb87eb1347a2c942ef1517d045d726a pool/main/libn/libnma/libnma0_1.10.6-5+rpt1_amd64.deb
@@ -40,6 +41,7 @@ arm64 ca5fbc487478f8340c8c6a6076a005e7785ee1ed709e9f0cafc12494551d342e pool/main
 arm64 b732015f19ff0b5660fbee58a16e0431f10c485b144d66e226061dba28c2b521 pool/main/p/pplug-ejecter/pplug-ejecter-data_1.20_arm64.deb
 arm64 325f27352402b5bcf5d43938b78f4f5b4be903cb422029e179e1e26d725b27e6 pool/main/p/pplug-cpu/lpplug-cpu_1.11_arm64.deb
 arm64 5dec4b3db0d7bf209db09466b34d1b0e24110bada847e8cc302e455a690d4288 pool/main/p/pplug-clock/lpplug-clock_1.14_arm64.deb
+arm64 ba923abe2f74f925a3a759838df6468168b12539f8f5b9abdc04086f8af98c63 pool/main/p/pplug-batt/lpplug-batt_1.13_arm64.deb
 arm64 27fd8132a1aed45738d247218a192ba8af126f0a698139c1b6f7cc06d5ebebdd pool/main/p/pishutdown/pishutdown_0.44_arm64.deb
 arm64 b6fd03bd7f380f0b9a8c56458857966e6483103106e9f6941f1153ae0cb7aa41 pool/main/p/pi-greeter/pi-greeter_1.3_arm64.deb
 arm64 14126a3161b5339185fd37b04f775919fb0d1f0ebc9548713bc01c29f5c9484e pool/main/libn/libnma/libnma0_1.10.6-5+rpt1_arm64.deb

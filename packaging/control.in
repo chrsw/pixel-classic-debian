@@ -6,10 +6,10 @@ Section: x11
 Priority: optional
 Depends: xserver-xorg, x11-xserver-utils, dbus-user-session, dbus-bin, xdg-user-dirs,
  openbox (>= 3.6.1-12+rpt1), lxsession, lxsession-logout, lxpolkit, lxmenu-data,
- lxpanel-pi, lpplug-menu, lpplug-netman, lpplug-volumepulse, lpplug-bluetooth, lpplug-ejecter, lpplug-cpu, lpplug-clock,
+ lxpanel-pi, lpplug-menu, lpplug-netman, lpplug-volumepulse, lpplug-bluetooth, lpplug-ejecter, lpplug-cpu, lpplug-clock, lpplug-batt,
  pcmanfm, lxterminal, pishutdown, gvfs, gvfs-backends, gvfs-fuse, udisks2,
  pix-theme, rpd-icons, rpd-wallpaper, fonts-piboto, fonts-dejavu-core, gnome-icon-theme, librsvg2-common,
- network-manager, libnm0, bluez, pipewire-pulse | pulseaudio, wireplumber | pulseaudio, rfkill,
+ network-manager, wpasupplicant, wireless-regdb, libnm0, bluez, libspa-0.2-bluetooth, xinput, pipewire-pulse | pulseaudio, wireplumber | pulseaudio, rfkill,
  chromium | firefox-esr
 Description: 2016 Raspberry Pi PIXEL desktop, as a separate X11 session
  Built locally by install.sh from pixel-classic-debian. Adds a "PIXEL Classic"

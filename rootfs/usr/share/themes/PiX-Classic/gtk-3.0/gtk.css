@@ -2,7 +2,7 @@
 @import url("../../PiX/gtk-3.0/gtk.css");
 
 /* Panel: 32px icons in a 36px bar leave no room for normal button padding. */
-#smenu, #bluetooth, #netman, #volumepulse, #cpu, #clock, #ejecter,
+#smenu, #bluetooth, #netman, #volumepulse, #batt, #cpu, #clock, #ejecter,
 #launchbar button, #taskbar button {
   min-height: 0;
   min-width: 0;
@@ -10,6 +10,9 @@
 }
 #launchbar button { padding: 0 2px; }
 #clock { padding: 0 3px; color: #000000; }
+
+/* The battery is only an indicator, so no button outline. */
+#batt, #batt:hover, #batt:active { border-color: transparent; background: none; box-shadow: none; }
 
 /* The CPU meter was a plain graph in 2016, not a button. */
 #cpu, #cpu:hover, #cpu:active {

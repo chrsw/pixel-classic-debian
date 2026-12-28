@@ -25,6 +25,15 @@ seed /etc/xdg/pixel-classic/pcmanfm/LXDE-pi/desktop-items-0.conf pcmanfm/LXDE-pi
 command -v xdg-user-dirs-update >/dev/null && xdg-user-dirs-update
 mkdir -p "$(xdg-user-dir DESKTOP 2>/dev/null || echo "$HOME/Desktop")"
 
+# Tap the touchpad to click. Only touchpads have this property.
+if command -v xinput >/dev/null; then
+  for id in $(xinput list --id-only 2>/dev/null); do
+    case $(xinput list-props "$id" 2>/dev/null) in
+      *"libinput Tapping Enabled ("*) xinput set-prop "$id" "libinput Tapping Enabled" 1 ;;
+    esac
+  done
+fi
+
 # Services started by systemd or D-Bus need the session environment too.
 if command -v dbus-update-activation-environment >/dev/null; then
   dbus-update-activation-environment --systemd DISPLAY XAUTHORITY \

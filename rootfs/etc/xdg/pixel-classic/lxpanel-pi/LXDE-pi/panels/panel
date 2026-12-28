@@ -108,6 +108,18 @@ Plugin {
     Size=2
   }
 }
+# Hides itself on machines without a battery.
+Plugin {
+  type=batt
+  Config {
+  }
+}
+Plugin {
+  type=space
+  Config {
+    Size=2
+  }
+}
 Plugin {
   type=cpu
   Config {

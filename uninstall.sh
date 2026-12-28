@@ -37,7 +37,7 @@ done
 packages=()
 for p in pixel-classic-desktop pi-greeter pishutdown lxpanel-pi lpplug-menu lpplug-netman \
   pplug-netman-schema lp-connection-editor lpplug-volumepulse lpplug-bluetooth lpplug-ejecter \
-  pplug-ejecter-data lpplug-cpu lpplug-clock pix-theme gtk2-engines-clearlookspix rpd-icons \
+  pplug-ejecter-data lpplug-cpu lpplug-clock lpplug-batt pix-theme gtk2-engines-clearlookspix rpd-icons \
   rpd-wallpaper fonts-piboto; do
   if installed "$p"; then packages+=("$p"); fi
 done

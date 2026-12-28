@@ -1,0 +1,30 @@
+#!/bin/sh
+# Volume and brightness keys for the PIXEL Classic session, run by Openbox.
+
+volume() { wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ "$1"; }
+
+# logind lets the person at the screen set the backlight without root.
+brightness() {
+  for dir in /sys/class/backlight/*; do
+    [ -r "$dir/max_brightness" ] || continue
+    max=$(cat "$dir/max_brightness")
+    now=$(cat "$dir/brightness")
+    step=$((max / 20)); [ "$step" -gt 0 ] || step=1
+    new=$((now + $1 * step))
+    [ "$new" -le "$max" ] || new=$max
+    [ "$new" -ge "$step" ] || new=$step   # never fully dark
+    busctl call org.freedesktop.login1 /org/freedesktop/login1/session/auto \
+      org.freedesktop.login1.Session SetBrightness ssu backlight "${dir##*/}" "$new"
+    return
+  done
+}
+
+case ${1:-} in
+  volume-up) wpctl set-mute @DEFAULT_AUDIO_SINK@ 0; volume 5%+ ;;
+  volume-down) volume 5%- ;;
+  mute) wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle ;;
+  mic-mute) wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle ;;
+  brightness-up) brightness 1 ;;
+  brightness-down) brightness -1 ;;
+  *) echo "Usage: pixel-keys volume-up|volume-down|mute|mic-mute|brightness-up|brightness-down" >&2; exit 2 ;;
+esac

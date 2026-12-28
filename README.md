@@ -69,6 +69,8 @@ first login.
 - The active window's taskbar button is not drawn pressed in; the current panel
   no longer marks it.
 - The menu has no search box, but typing while it is open starts a search.
+- Laptops get a battery indicator, working volume and brightness keys, and
+  tap-to-click. The 2016 desktop had none of these set up.
 - The Wolfram and Mathematica launchers are left out; they are only for the Pi.
 - Apps use GTK 3 now, so some spacing differs by a pixel or two.
 - GTK 4 / libadwaita apps ignore themes and look like they do in GNOME.
